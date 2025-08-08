@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>اوپن سیٹو - ہمارے بارے میں</title>
+  <style>
+    :root {
+      --max-width: 1200px;
+      --gutter: 24px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: #1F2937;
+      background: #fff;
+    }
+    .about-wrapper {
+      background-color: #F7F9FB;
+      position: relative;
+      overflow: hidden;
+    }
+    .white-tilted-layer {
+      position: absolute; top: 60px;
+      width: 100%; height: 1300px;
+      background: white;
+      transform: skewY(-5deg);
+      z-index: 0;
+    }
+    .blue-shapes {
+      position: absolute; top: -45px; right: 0;
+      z-index: 1; transform: skewY(-5deg);
+    }
+    .blue1, .blue2 { position: absolute; transform: skewX(-30deg); }
+    .blue1 {
+      background-color: #80E9FF;
+      width: 35vw; max-width: 420px;
+      height: 25px; top: 50px; right: 10px;
+      z-index: 1;
+    }
+    .blue2 {
+      background-color: #185ADB;
+      width: 10vw; max-width: 120px;
+      height: 25px; top: 70px; right: 200px;
+      z-index: 2;
+    }
+    .section {
+      position: relative;
+      max-width: var(--max-width);
+      padding: 8rem var(--gutter) 4rem;
+      margin: 0 auto;
+      z-index: 2;
+    }
+    .about-heading {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #032E83;
+      margin: 0 0 1.5rem;
+      text-align: right;
+    }
+    .top-container {
+      display: flex;
+      gap: 8rem;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: center;
+      margin-bottom: 4rem;
+    }
+    .top-text {
+      flex: 1 1 320px;
+      max-width: 500px;
+      text-align: right;
+    }
+    .top-text .highlight {
+      color: #0A55A7;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .top-text h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      line-height: 1.3;
+      margin: 0.5rem 0 1.5rem;
+      color: #032E83;
+    }
+    .top-text p {
+      color: #425466;
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-bottom: 1rem;
+    }
+    .top-image {
+      flex: 0 1 320px;
+      max-width: 320px;
+    }
+    .top-image img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      background: #fff;
+      padding: 2rem;
+      box-shadow: 0 20px 90px rgba(0,0,0,0.12);
+      border-radius: 15px;
+      justify-items: center;
+    }
+    
+    .grid-box {
+      background: #F5F7FA;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+      width: 100%;
+      text-align: right;
+    }
+    .grid-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    }
+    .grid-box h3 {
+      font-size: 1.2rem;
+      color: #032E83;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .grid-box p {
+      color: #425466;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    @media (max-width: 768px) {
+      .section { padding: 6rem var(--gutter) 3rem; }
+      .about-heading {
+        font-size: 2rem;
+        text-align: center;
+      }
+      .top-container { flex-direction: column; }
+      .top-text { text-align: center; }
+      .top-text h2 { font-size: 1.5rem; }
+    }
+    @media (max-width: 480px) {
+      .about-heading { font-size: 1.75rem; }
+      .top-text { font-size: 0.9rem; }
+      .top-text h2 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <section class="about-wrapper">
+    <div class="white-tilted-layer"></div>
+    <div class="blue-shapes">
+      <div class="blue1"></div>
+      <div class="blue2"></div>
+    </div>
+
+    <div class="section">
+      <div class="top-container">
+        <div class="top-text">
+          <h1 class="about-heading">ہمارے بارے میں</h1>
+          <p class="highlight">ایک شناخت ایک وقت میں</p>
+          <h2>اوپن سیٹو بھارت کے اپنے انٹرنیٹ کا پل ہے۔</h2>
+          <p>ہم ہر ہندوستانی کو ان کی مادری زبان میں ویب تک رسائی کے قابل بناتے ہیں، کوئی انگریزی، کوئی نئی ایپس، کوئی گیٹ کیپرز نہیں۔</p>
+          <p>ایک آزاد، وکندریقرت، اور جامع انٹرنیٹ کے وژن سے پیدا ہوا، OpenSetu صارفین کو ہینڈ شیک کے ذریعے چلنے والے اور بھارت میں جڑے ہوئے کثیر لسانی ویب کو غیر مقفل کرنے کے لیے اپنی DNS ترتیبات کو تبدیل کرنے دیتا ہے۔ یہ آپ کی شرائط پر انٹرنیٹ ہے، جہاں ڈومین کے نام غیر ملکی اسکرپٹ یا مرکزی کنٹرول میں نہیں ہیں ، بلکہ آپ کی اپنی زبان میں ہیں، جو آپ کی ملکیت ہیں۔</p>
+          <p>ہم اجارہ داریوں سے انٹرنیٹ کا دوبارہ دعوی کر رہے ہیں اور اسے لوگوں کو ایک وقت میں ایک نام، ایک زبان، ایک شناخت دے رہے ہیں۔</p>
+        </div>
+        <div class="top-image">
+          <img src="img5.png" alt="تصویر">
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="grid-box">
+          <h3>بلڈرز کے لیے</h3>
+          <p>OpenSetu اختراع کے لیے ایک کھیل کا میدان ہے۔ مقامی ایپس بنانے والے ڈویلپرز سے لے کر ڈیجیٹل شناخت کا از سر نو تصور کرنے والے اسٹارٹ اپس تک، بھارت کے پاس اب ایک وکندریقرت بنیاد ہے جس کی تشکیل کے لیے تیار ہے۔ مقامی ڈومین ناموں، کثیر لسانی لاگ ان، اور ایک کھلے DNS کے ساتھ، آپ ایسی خدمات بنا سکتے ہیں جو 1.4 بلین آوازوں سے براہ راست ان کی اپنی زبان میں بات کریں۔</p>
+        </div>
+        <div class="grid-box">
+          <h3>سرمایہ کاروں کے لیے</h3>
+          <p>بھارت کھلے انٹرنیٹ پر انسانیت کا سب سے بڑا حصہ ہے۔ OpenSetu صرف بنیادی ڈھانچہ نہیں ہے، یہ بنیادی طاقت ہے۔ ہم زبان کی رکاوٹ کو ہٹا کر اور افراد کو ڈیجیٹل ملکیت واپس کر کے اگلے ارب صارفین کو غیر مقفل کر رہے ہیں۔ ماحولیاتی نظام انفرا ٹیک جیسے OS اور براؤزرز سے لے کر ڈیجیٹل شناخت، ادائیگیوں، تجارت اور مواصلات جیسی خدمات تک ہر چیز کو نئی شکل دے گا، یہ سب بھارت کی سب سے بنیادی پرت پر سوار ہیں: اس کا اپنا انٹرنیٹ۔ اس پر تعمیر ہونے والی ریلوں اور بانیوں میں سرمایہ کاری کریں اور آپ ڈیجیٹل بھارت کے مستقبل میں سرمایہ کاری کریں۔</p>
+        </div>
+        <div class="grid-box">
+          <h3>حکومتوں کے لیے</h3>
+          <p>ڈیجیٹل عوامی سامان ڈیجیٹل پبلک انفراسٹرکچر کے مستحق ہیں۔ OpenSetu کو شفافیت، شمولیت اور خودمختاری کے ساتھ بنایا گیا ہے۔ ہم انڈیا اسٹیک کے وژن کے ساتھ ہم آہنگ ہیں اور ہر شہری کو ان کی مادری زبان میں ڈیجیٹل خدمات تک رسائی کے لیے بااختیار بناتے ہیں۔ دیہی رسائی سے لے کر قومی سطح تک، OpenSetu حکومتوں کو مکمل اسٹیک ڈیجیٹل شمولیت کے لیے ایک محفوظ، خودمختار راستہ فراہم کرتا ہے۔<br>بھارت کو عالمی انٹرنیٹ تک پہنچنے کی ضرورت نہیں ہے۔ OpenSetu کے ساتھ، ہم اپنی زبان میں ، اپنی شرائط پر آگے بڑھتے ہیں۔</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
